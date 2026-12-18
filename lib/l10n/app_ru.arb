@@ -1,0 +1,72 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Soundwavemedia",
+  "appSubtitle": "Кабинет музыкального дистрибьютора",
+  "navDashboard": "Главная",
+  "navReleases": "Мои релизы",
+
+  "loginTitle": "Вход в аккаунт",
+  "loginDescription": "Управляйте релизами, статистикой прослушиваний и роялти в одном месте.",
+  "emailLabel": "Email",
+  "emailHint": "artist@soundwave.media",
+  "passwordLabel": "Пароль",
+  "passwordHint": "Введите пароль",
+  "showPasswordTooltip": "Показать пароль",
+  "hidePasswordTooltip": "Скрыть пароль",
+  "loginButton": "Войти",
+  "loggingIn": "Вход...",
+  "demoCredentialsTitle": "Демо-доступ",
+  "demoCredentialsBody": "Email: artist@soundwave.media\nПароль: 123456",
+  "demoAutofillButton": "Заполнить демо-данные",
+  "validationEmailEmpty": "Введите email",
+  "validationEmailInvalid": "Введите корректный email",
+  "validationPasswordEmpty": "Введите пароль",
+  "validationPasswordMinLength": "Пароль должен содержать минимум 6 символов",
+
+  "logoutTooltip": "Выйти из аккаунта",
+  "logoutDialogTitle": "Выход из аккаунта",
+  "logoutDialogMessage": "Вы уверены, что хотите завершить текущую сессию?",
+  "logoutCancel": "Отмена",
+  "logoutConfirm": "Выйти",
+
+  "dashboardGreeting": "Привет, {name}!",
+  "@dashboardGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "dashboardOverviewSubtitle": "Сводка по вашему каталогу и начислениям",
+  "metricReleases": "Релизы",
+  "metricStreams": "Прослушивания",
+  "metricBalance": "Текущий баланс",
+  "recentUpdatesTitle": "Последние обновления",
+  "noUpdatesTitle": "Обновлений пока нет",
+  "noUpdatesSubtitle": "Здесь появятся уведомления о модерации и начислениях роялти.",
+
+  "releasesTitle": "Мои релизы",
+  "filterAll": "Все",
+  "statusModeration": "На модерации",
+  "statusPublished": "Опубликован",
+  "statusRejected": "Отклонён",
+  "releaseDateLabel": "Дата релиза: {date}",
+  "@releaseDateLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyReleasesTitle": "Релизы не найдены",
+  "emptyReleasesSubtitle": "В выбранной категории пока нет релизов.",
+  "emptyAllReleasesSubtitle": "Загрузите первый релиз, чтобы отслеживать его статус.",
+
+  "errorTitle": "Произошла ошибка",
+  "retryButton": "Повторить",
+  "errorNetwork": "Нет подключения к сети. Проверьте интернет и повторите попытку.",
+  "errorUnauthorized": "Сессия истекла или неверные учётные данные.",
+  "errorServer": "Ошибка сервера. Попробуйте позже.",
+  "errorValidation": "Проверьте корректность введённых данных.",
+  "errorUnknown": "Не удалось выполнить запрос. Попробуйте ещё раз."
+}
